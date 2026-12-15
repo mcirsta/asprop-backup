@@ -1,0 +1,4 @@
+body{max-width:42rem;margin:0 auto;padding:2rem 1.2rem;font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:#222;background:#fff}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}a{color:#0b57a4}
+hr{margin:3rem 0;border:0;border-top:1px solid #ccc}footer{margin-top:3rem;color:#666;font-size:.9rem}
+@media(prefers-color-scheme:dark){body{color:#ddd;background:#181a1b}a{color:#8ab8f0}hr{border-color:#444}footer{color:#999}}
